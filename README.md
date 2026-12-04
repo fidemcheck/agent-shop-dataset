@@ -17,6 +17,10 @@ The question behind it: when an AI agent is about to buy from a shop it has neve
 
 Most shops let agents in. Fewer than half let an agent find out who runs them.
 
+## Update, 4 December 2026: 3,388 shops
+
+We have since checked 3,388 shops with the same method. Only 38% name a company that an official register or an OV/EV certificate confirms; 26% publish no company a program can find and 29% could not be checked. Full table and what it means for agent builders and shops: [Can an AI agent tell who runs an online shop?](https://fidemcheck.com/can-ai-agents-tell-who-runs-a-shop.html). Every shop with company backing has a public page, listed at [fidemcheck.com/tiendas/](https://fidemcheck.com/tiendas/).
+
 ## Files
 
 - `shops.csv`: one row per shop.
